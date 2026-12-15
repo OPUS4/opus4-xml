@@ -16,8 +16,8 @@
     "opus4-repo/opus4-common": "dev-master as 4.11"
   },
   "require-dev": {
-    "opus4-repo/framework": "4.10.1",
-    "phpunit/phpunit": "10.*",
+    "opus4-repo/framework": "dev-master as 4.11",
+    "phpunit/phpunit": "*",
     "opus4-repo/codesniffer": "dev-laminas"
   },
   "config": {
